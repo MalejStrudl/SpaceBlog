@@ -1,0 +1,5 @@
+[
+  { "label": "Domů", "href": "/" },
+  { "label": "Články", "href": "/clanky/" },
+  { "label": "O blogu", "href": "/o-blogu/" }
+]

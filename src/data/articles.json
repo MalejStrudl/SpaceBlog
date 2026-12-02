@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "mars-ruda-planeta",
+    "title": "Mars: rudá planeta",
+    "excerpt": "Proč je Mars červený a jak vysoká je sopka Olympus Mons?",
+    "category": "Planety",
+    "date": "2026-11-18",
+    "image": "/images/mars.svg",
+    "alt": "Ilustrace rudé planety Mars s bílou polární čepičkou",
+    "featured": true,
+    "content": [
+      "Za rezavou barvou Marsu stojí oxidy železa, které pokrývají jeho povrch v podobě jemného prachu.",
+      "Na Marsu najdeme Olympus Mons, nejvyšší známou sopku ve sluneční soustavě. Od úpatí měří přibližně 22 kilometrů.",
+      "Kolem Marsu obíhají dva malé měsíce – Phobos a Deimos."
+    ]
+  },
+  {
+    "slug": "zivot-hvezd",
+    "title": "Jak se rodí a umírají hvězdy",
+    "excerpt": "Od oblaku plynu přes miliardy let svitu až po bílého trpaslíka nebo supernovu.",
+    "category": "Hvězdy",
+    "date": "2026-11-10",
+    "image": "/images/hvezda.svg",
+    "alt": "Ilustrace zářící hvězdy obklopené barevnou mlhovinou",
+    "featured": false,
+    "content": [
+      "Hvězdy vznikají v obřích oblacích plynu a prachu, kterým říkáme mlhoviny.",
+      "Většinu života tráví hvězdy přeměnou vodíku na helium. Naše Slunce je v této fázi asi 4,6 miliardy let.",
+      "Hvězdy podobné Slunci skončí jako bílí trpaslíci, ty mnohem hmotnější vybuchnou jako supernovy."
+    ]
+  },
+  {
+    "slug": "mezinarodni-vesmirna-stanice",
+    "title": "ISS: laboratoř na oběžné dráze",
+    "excerpt": "Mezinárodní vesmírná stanice je obydlená nepřetržitě už od roku 2000.",
+    "category": "Kosmonautika",
+    "date": "2026-10-21",
+    "image": "/images/stanice.svg",
+    "alt": "Ilustrace vesmírné stanice se solárními panely nad Zemí",
+    "featured": false,
+    "content": [
+      "ISS obíhá Zemi ve výšce přibližně 400 kilometrů. Jeden oběh jí trvá zhruba 90 minut.",
+      "Od listopadu 2000 je stanice bez přestávky obydlená.",
+      "Provoz stanice je plánován zhruba do roku 2030."
+    ]
+  },
+  {
+    "slug": "jak-pozorovat-oblohu",
+    "title": "Jak začít pozorovat noční oblohu",
+    "excerpt": "Stačí tmavé místo, trocha trpělivosti a pár jednoduchých rad.",
+    "category": "Pozorování",
+    "date": "2026-10-05",
+    "image": "/images/obloha.svg",
+    "alt": "Ilustrace hvězdné oblohy nad siluetou kopců",
+    "featured": false,
+    "content": [
+      "Vydejte se za město, kde vás neruší světelné znečištění.",
+      "Oči si na tmu zvykají 20 až 30 minut. Na mapu svítěte červeným světlem.",
+      "Pro začátek stačí vlastní oči nebo obyčejný triedr."
+    ]
+  }
+]

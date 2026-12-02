@@ -1,0 +1,18 @@
+---
+// variant: "small" || "large"
+const { title, text, variant = 'small' } = Astro.props;
+---
+
+<section class={`hero hero--${variant}`}>
+  <div class="container">
+    <h1>{title}</h1>
+    {text && <p class="hero__text">{text}</p>}
+    {
+      Astro.slots.has('default') && (
+        <div class="hero__actions">
+          <slot />
+        </div>
+      )
+    }
+  </div>
+</section>

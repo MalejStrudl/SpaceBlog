@@ -1,0 +1,11 @@
+/* Pomocné třídy */
+@layer utilities {
+  .container {
+    width: min(100% - 2rem, var(--container-width));
+    margin-inline: auto;
+  }
+
+  .section {
+    padding-block: var(--space-l);
+  }
+}

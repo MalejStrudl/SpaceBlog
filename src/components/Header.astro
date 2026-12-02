@@ -1,0 +1,37 @@
+---
+import navigation from "../data/navigation.json";
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="header">
+  <div class="header__inner container">
+    <a class="header__logo" href="/">Hvězdný deník</a>
+
+    <button class="header__toggle" type="button" aria-expanded="false" aria-controls="hlavni-menu">Menu</button>
+
+    <nav class="header__nav" id="hlavni-menu" aria-label="Hlavní navigace">
+      <ul class="header__list">
+        {navigation.map((item) => (
+          <li>
+            <a class="header__link" href={item.href} aria-current={currentPath === item.href ? "page" : undefined}>
+              
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Otevření / zavření mobilního menu
+  const toggle = document.querySelector(".header__toggle");
+  const nav = document.querySelector(".header__nav");
+
+  toggle?.addEventListener("click", () => {
+    const isOpen = nav?.classList.toggle("header__nav--open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+  });
+</script>

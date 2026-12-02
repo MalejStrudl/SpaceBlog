@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Button from '../../components/Button.astro';
+import articles from '../../data/articles.json';
+
+// Pro každý článek z JSON se vygeneruje jedna stránka /clanky/<slug>/
+export function getStaticPaths() {
+  return articles.map((article) => ({
+    params: { slug: article.slug },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props;
+---
+
+<BaseLayout title={article.title}>
+  <article class="article container">
+    <header>
+      <p class="article__category">{article.category}</p>
+      <h1>{article.title}</h1>
+      <time class="article__date" datetime={article.date}>
+        {new Date(article.date).toLocaleDateString('cs-CZ')}
+      </time>
+    </header>
+
+    <img class="article__image" src={article.image} alt={article.alt} width="800" height="450" />
+
+    {article.content.map((paragraph) => <p class="article__text">{paragraph}</p>)}
+
+    <Button href="/clanky/" variant="secondary">← Zpět na články</Button>
+  </article>
+</BaseLayout>

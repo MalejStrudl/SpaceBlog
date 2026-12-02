@@ -1,0 +1,17 @@
+# build výstup
+dist/
+.astro/
+
+# závislosti
+node_modules/
+
+# logy
+npm-debug.log*
+
+# prostředí
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db

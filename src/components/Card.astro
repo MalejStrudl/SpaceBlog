@@ -1,0 +1,20 @@
+---
+// Karta článku. Článek s "featured": true dostane modifikátor card--featured.
+const { article } = Astro.props;
+---
+
+<article class:list={['card', { 'card--featured': article.featured }]}>
+  <div class="card__inner">
+    <img class="card__image" src={article.image} alt={article.alt} width="800" height="450"/>
+    <div class="card__body">
+      <p class="card__category">{article.category}</p>
+      <h3 class="card__title">
+        <a class="card__link" href={`/clanky/${article.slug}/`}>{article.title}</a>
+      </h3>
+      <p>{article.excerpt}</p>
+      <time class="card__date" datetime={article.date}>
+        {new Date(article.date).toLocaleDateString('cs-CZ')}
+      </time>
+    </div>
+  </div>
+</article>

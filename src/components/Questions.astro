@@ -1,0 +1,14 @@
+---
+const { items } = Astro.props;
+---
+
+<div class:list={['accordion']}>
+  {
+    items.map((item: { question: unknown; answer: unknown; }) => (
+      <details class="accordion__item">
+        <summary class="accordion__question">{item.question}</summary>
+        <p class="accordion__answer">{item.answer}</p>
+      </details>
+    ))
+  }
+</div>

@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Hero from '../../components/Hero.astro';
+import Card from '../../components/Card.astro';
+import articles from '../../data/articles.json';
+---
+
+<BaseLayout title="Články">
+  <Hero title="Články" text="Všechny články na jednom místě." />
+
+  <section class="section container">
+    <h2>Všechny články</h2>
+    <div class="cards">
+      {articles.map((article) => <Card article={article} />)}
+    </div>
+  </section>
+</BaseLayout>

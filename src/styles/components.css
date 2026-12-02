@@ -1,0 +1,242 @@
+@layer components {
+
+/* Skip link */
+.skip-link {
+    position: absolute;
+    top: -3rem;
+    left: var(--space-s);
+    padding: var(--space-xs);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+.skip-link:focus {
+    top: var(--space-s);
+  }
+
+/* Header + mobilní navigace */
+.header {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+.header__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-s);
+    padding-block: var(--space-s);
+  }
+
+.header__logo {
+    color: var(--color-text);
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+.header__toggle {
+    padding: var(--space-xs) var(--space-s);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    background: none;
+    cursor: pointer;
+  }
+
+.header__nav {
+    display: none;
+    width: 100%;
+  }
+
+.header__nav--open {
+    display: block;
+  }
+
+.header__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding: 0;
+    list-style: none;
+  }
+
+.header__link {
+    color: var(--color-text);
+  }
+
+.header__link[aria-current="page"] {
+    color: var(--color-primary);
+    font-weight: bold;
+  }
+
+  @media (min-width: 48rem) {
+.header__toggle {
+      display: none;
+    }
+
+.header__nav {
+      display: block;
+      width: auto;
+    }
+
+.header__list {
+      flex-direction: row;
+      gap: var(--space-m);
+    }
+  }
+
+/* Hero */
+.hero {
+    padding-block: var(--space-l);
+    background-color: var(--color-surface);
+  }
+
+.hero--large {
+    padding-block: calc(var(--space-l) * 2);
+    text-align: center;
+  }
+
+.hero__text {
+    margin-top: var(--space-xs);
+    color: var(--color-muted);
+  }
+
+.hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    margin-top: var(--space-m);
+  }
+
+.hero--large .hero__actions {
+    justify-content: center;
+  }
+
+/* Button */
+.button {
+    display: inline-block;
+    padding: var(--space-xs) var(--space-m);
+    border: 2px solid var(--color-primary);
+    border-radius: var(--radius);
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+.button--primary {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+  }
+
+.button--secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+  }
+
+/* Mřížka karet */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-m);
+  }
+
+/* Card (s container query) */
+.card {
+    container-type: inline-size;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+.card--featured {
+    grid-column: 1 / -1;
+    border-color: var(--color-primary);
+  }
+
+.card__image {
+    width: 100%;
+  }
+
+.card__body {
+    padding: var(--space-s);
+  }
+
+.card__category,
+.card__date {
+    color: var(--color-muted);
+    font-size: var(--font-size-sm);
+  }
+
+.card__title {
+    margin-block: var(--space-xs);
+    font-size: var(--font-size-lg);
+  }
+
+.card__link {
+    color: var(--color-text);
+  }
+
+  @container (min-width: 36rem) {
+.card__inner {
+      display: flex;
+      align-items: center;
+    }
+
+.card__image {
+      width: 50%;
+    }
+  }
+
+/* Questions */
+
+.accordion__question {
+    padding: var(--space-s);
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+.accordion__answer {
+    padding: 0 var(--space-s) var(--space-s);
+  }
+
+.accordion__item {
+    margin-bottom: 0;
+    border: 0;
+    border-bottom: 1px solid var(--color-border);
+    border-radius: 0;
+  }
+
+.accordion__question,
+.accordion__answer {
+    padding-inline: 0;
+  }
+
+/* Detail článku */
+.article {
+    max-width: 44rem;
+    padding-block: var(--space-l);
+  }
+
+.article__category,
+.article__date {
+    color: var(--color-muted);
+    font-size: var(--font-size-sm);
+  }
+
+.article__image {
+    margin-block: var(--space-m);
+    border-radius: var(--radius);
+  }
+
+.article__text {
+    margin-bottom: var(--space-s);
+  }
+
+/*Footer*/
+
+.footer {
+    margin-top: var(--space-l);
+    padding-block: var(--space-m);
+    border-top: 1px solid var(--color-border);
+    color: var(--color-muted);
+    font-size: var(--font-size-sm);
+  }
+}
